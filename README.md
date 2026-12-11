@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e6f23a42-cfeb-44bb-959f-1eb3f34fd437" /># Ex08 Event Registration Web Application
+# Ex08 Event Registration Web Application
 ## Date:11/12/2026
 
 ## AIM:
